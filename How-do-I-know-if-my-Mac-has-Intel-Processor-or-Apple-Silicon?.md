@@ -17,4 +17,4 @@ _As a general rule: If your Mac is from 2021 or later, it’s probably Apple Sil
 
 **For example:**
 
-<img width="282" height="485" alt="image" src="https://github.com/user-attachments/assets/2c368c14-522b-4f8e-985c-186caad13a64" />
+<img width="282" height="485" alt="Screenshot of the macOS “About This Mac” window showing a MacBook Pro (16-inch, 2021) with the line “Chip: Apple M1 Max” highlighted by a yellow arrow." src="https://github.com/user-attachments/assets/2c368c14-522b-4f8e-985c-186caad13a64" />
