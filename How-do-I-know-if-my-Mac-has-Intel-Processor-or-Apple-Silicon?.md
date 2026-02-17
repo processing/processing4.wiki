@@ -10,7 +10,7 @@ To check:
 
 **Then:**
 
-• If it says Apple M1 / M2 / M3 / M4 → download **Apple Silicon**
+• If it says Apple M1 / M2 / M3 / M4... → download **Apple Silicon**
 • If it says Intel → download **Intel**
 
 As a general rule: If your Mac is from 2021 or later, it’s probably Apple Silicon.
