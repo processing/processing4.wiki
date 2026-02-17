@@ -8,11 +8,13 @@ To check:
 2. Click "About This Mac"
 3. Look at the line called "Chip" or "Processor"
 
-Then:
+**Then:**
 
 • If it says Apple M1 / M2 / M3 / M4 → download **Apple Silicon**
 • If it says Intel → download **Intel**
 
 As a general rule: If your Mac is from 2021 or later, it’s probably Apple Silicon.
+
+**For example:**
 
 <img width="282" height="485" alt="image" src="https://github.com/user-attachments/assets/2c368c14-522b-4f8e-985c-186caad13a64" />
