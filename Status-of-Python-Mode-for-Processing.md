@@ -1,7 +1,3 @@
-# Python Mode for Processing: current status
-
-Python Mode lets you write Processing sketches in Python. It uses Jython, an implementation of Python that runs on Java.
-
 **Python Mode is no longer maintained.** Nobody fixes its bugs, adds features, or updates it for new Processing releases.
 
 ## Why Python Mode is no longer maintained
