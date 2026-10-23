@@ -26,7 +26,7 @@ To install Python Mode for Processing 3:
 
 ## Do not use Python Mode with Processing 4
 
-A version of Python Mode was released for Processing 4, but development stopped before it fully worked. New Processing 4 releases are not tested with it, so each release can break more of it. Known issues include [#350](https://github.com/processing/processing4/issues/350), [#793](https://github.com/processing/processing4/issues/793), and [#1450](https://github.com/processing/processing4/issues/1450).
+A version of Python Mode was released for Processing 4, but development stopped before it fully worked. New Processing 4 releases are not tested with it, so each release can break more of it. Known issues include [#350](https://github.com/processing/processing4/issues/350), [#793](https://github.com/processing/processing4/issues/793), [#1450](https://github.com/processing/processing4/issues/1450), and [#1588](https://github.com/processing/processing4/issues/1588)
 
 **We do not recommend using Python Mode with Processing 4.**
 
